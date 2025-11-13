@@ -1,0 +1,14 @@
+body { background:#050507; color:#f5f3f0; font-family:system-ui; margin:0; }
+.site-header { position:sticky; top:0; padding:14px; background:#050507ee; display:flex; gap:20px; }
+.brand { font-weight:bold; text-transform:uppercase; }
+.main-nav a { margin-right:12px; color:#f5f3f0; }
+main { max-width:960px; margin:auto; padding:20px; }
+section { padding:80px 0; border-bottom:1px solid #1b1d22; }
+.hero-inner { display:flex; justify-content:space-between; gap:40px; }
+.hero-card-stack { position:relative; width:300px; height:360px; }
+.hero-card { position:absolute; width:260px; padding:18px; border-radius:18px;
+  background:#12131a; border:1px solid rgba(255,255,255,0.12); color:#f5f3f0; }
+.hero-card:nth-child(1){ transform:rotate(-6deg) translate(-20px,-10px); }
+.hero-card:nth-child(2){ transform:rotate(4deg) translate(40px,20px); opacity:0.9; }
+.btn-primary { padding:10px 16px; background:#ff1e6e; color:#050507; border-radius:999px; text-decoration:none; }
+.case-thumb { width:100%; height:140px; background:#333; border-radius:14px; }
